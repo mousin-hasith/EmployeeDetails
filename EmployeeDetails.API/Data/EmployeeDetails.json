@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Name": "Mousin",
+    "Email": "mousin@email.com",
+    "Phone": "9876543210",
+    "Department": "IT"
+  },
+  {
+    "Id": 2,
+    "Name": "John Doe",
+    "Email": "john.doe@example.com",
+    "Phone": "9876543210",
+    "Department": "Engineering"
+  },
+  {
+    "Id": 3,
+    "Name": "John Doe",
+    "Email": "john.doe@example.com",
+    "Phone": "9876543210",
+    "Department": "Engineering"
+  }
+]
